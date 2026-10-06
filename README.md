@@ -1,6 +1,6 @@
 <div align="center">
   <h2>Olá, eu sou o Marco Antônio! 👋</h2>
-  <p><em>Estudante Técnico em Desenvolvimento de Sistemas | Desenvolvedor Web & Especialista em Automação</em></p>
+  <p><em>Estudante Engenharia de Multiagentes de IA | Desenvolvedor Web & Especialista em Automação</em></p>
 </div>
 
 <br/>
@@ -9,8 +9,8 @@
 
 Sou apaixonado por tecnologia, eficiência e pela construção de soluções que resolvem problemas reais. Meu foco atual está na interseção entre o desenvolvimento de sistemas web modernos e a criação de fluxos de automação de alto impacto. 
 
-- 🎓 Cursando **Técnico em Desenvolvimento de Sistemas**.
-- 💻 Focado na construção de arquiteturas web escaláveis e fundação da marca de desenvolvimento **XSITES**.
+- 🎓 Cursando **Engenharia de Multiagentes de IA**.
+- 💻 Focado na construção de arquiteturas web escaláveis e fundação da marca de desenvolvimento
 - 🤖 Desenvolvendo automações avançadas de processos de negócios utilizando **Python, n8n e Integrações de API** (como a Meta Graph API).
 - 📚 Dedicado às boas práticas de engenharia de software e arquitetura, aplicando os princípios do *Código Limpo*.
 - ⚡ **Objetivo:** Otimizar negócios através de código limpo, inteligência artificial e processos automatizados.
