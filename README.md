@@ -1,6 +1,6 @@
 <div align="center">
   <h2>Olá, eu sou o Marco Antonio! 👋</h2>
-  <p><em>Estudante Engenharia de Multiagentes de IA | Desenvolvedor Web & Especialista em Automação</em></p>
+  <p><em>Programador</em></p>
 </div>
 
 <br/>
